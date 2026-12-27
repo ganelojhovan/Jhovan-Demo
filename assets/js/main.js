@@ -457,7 +457,7 @@
       showStatus(
         'success',
         greeting +
-          ' Your message is ready. This demo does not send email, so please write to hello@jhovanganelo.com to reach Jhovan.'
+          ' Your message is ready. This demo does not send email, so please write to ganelojhovan@gmail.com to reach Jhovan.'
       );
 
       if (submitButton) submitButton.blur();

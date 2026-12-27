@@ -32,16 +32,16 @@ python -m http.server 8080
 - **Hero** — primary action "View my work" jumps to the project grid; "Let's talk" jumps to the contact section. With JavaScript enabled, the hero copy and device image fade in once on load (600 ms, the image 100 ms behind); nothing else animates on scroll.
 - **Projects** — each project card is a button that opens a native `<dialog>` with the project image, title, and type. Escape, the close button, a backdrop click, or "Start a similar project" closes it and returns focus to the card that opened it. "View all projects" jumps to the three featured projects.
 - **Testimonials** — scroll-snap swipe carousel on phones and tablets, three-column grid from 960 px up. The dot buttons switch the active card, and the viewport responds to Left/Right/Home/End keys. Nothing autoplays.
-- **Contact form** — simulated entirely in the browser. Inline validation runs on submit, on blur after a field has content, and while typing in a field that already shows an error. Errors are announced in an error summary (`role="status"`) and focus moves to the first invalid field. A valid submit shows a success message that states the form is a demo and points to `hello@jhovanganelo.com`; typed values are kept.
+- **Contact form** — simulated entirely in the browser. Inline validation runs on submit, on blur after a field has content, and while typing in a field that already shows an error. Errors are announced in an error summary (`role="status"`) and focus moves to the first invalid field. A valid submit shows a success message that states the form is a demo and points to `ganelojhovan@gmail.com`; typed values are kept.
 - **Back to top** — the footer link returns to `#home`; the brand and the 404 page's buttons return to the landing page.
 - **404 page** — `404.html` reuses the brand, type, and colours, has no external calls, and links back to the homepage and the projects section.
 
 ## Demo content and placeholders
 
-The identity, copy, stats, testimonials, and contact details reproduce the supplied reference as approved demo content. Replace or confirm them before any public launch. In particular:
+The identity, copy, stats, testimonials, and contact details are demo content based on the supplied reference. Replace or confirm them before any public launch. In particular:
 
 - **Social links** (the four inline SVG icons beside the contact details) point to platform home pages (`linkedin.com`, `github.com`, `dribbble.com`, `behance.net`) as placeholders. Swap in real profile URLs in `index.html`.
-- **Contact details** — `hello@jhovanganelo.com`, `+63 912 345 6789`, and `Philippines` come from the reference.
+- **Contact details** — `ganelojhovan@gmail.com`, `+63 912 345 6789`, and `Philippines`. The email was updated on request; the phone number and location come from the reference.
 - **Stats and testimonials** — "20+", "10+", "2+", "100%", the three quotes, and the names and companies come from the reference and are not verified.
 - **Social share image** — `og:image` uses a relative path (`assets/img/og-image.png`). Crawlers such as Facebook and LinkedIn expect an absolute URL; update `og:url` and `og:image` to the real domain when one exists.
 - **404 asset paths** — `404.html` links to `assets/…` and `index.html` relatively, so it works when the host serves it from the site root. If the host serves 404s from nested paths, add a `<base href="/">` or make those paths root-relative.
