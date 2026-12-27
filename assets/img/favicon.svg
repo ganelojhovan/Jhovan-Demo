@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jhovan Ganelo">
+  <defs>
+    <linearGradient id="jg-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63b4ff"/>
+      <stop offset=".5" stop-color="#1d61ff"/>
+      <stop offset="1" stop-color="#3896ff"/>
+    </linearGradient>
+    <linearGradient id="jg-silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#d0d8e5"/>
+      <stop offset="1" stop-color="#8f9bae"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#07101d"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#a4bee2" stroke-opacity=".16" stroke-width="1.5"/>
+  <g transform="translate(3.25 19) scale(0.435)">
+    <path fill="url(#jg-blue)" d="M44 2h40L74 13H53v26H14L2 51h42z"/>
+    <path fill="url(#jg-silver)" d="M82 2h49l-9 11H73z"/>
+    <path fill="url(#jg-silver)" d="M131 13v28c0 7.2-5.8 13-13 13H62l10-11h46c2.8 0 5-2.2 5-5v-4h-28.5V22H123.5v-9z"/>
+  </g>
+</svg>
